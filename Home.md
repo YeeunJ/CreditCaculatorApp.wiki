@@ -12,6 +12,10 @@
 
       navbar와 viewModel을 사용해서 data를 전달하는 작업입니다.
 
+* [등록 기능 넣기](https://github.com/YeeunJ/CreditCaculatorApp/wiki/등록-기능-넣기)
+
+      과목별 학점을 추가하는 기능입니다.
+
 * [RecyclerView, CardView, 이벤트 사용](https://github.com/YeeunJ/CreditCaculatorApp/wiki/RecyclerView,-CardView,-이벤트-사용)
 
       과목별 학점을 보여주기 위한 작업입니다.
