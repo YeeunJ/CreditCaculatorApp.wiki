@@ -1,4 +1,4 @@
-[0. Home](https://github.com/YeeunJ/codingTogether/wiki)
+[0. Home](https://github.com/YeeunJ/CreditCaculatorApp/wiki)
 
 **1. 과정**
 
