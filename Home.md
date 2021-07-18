@@ -24,7 +24,7 @@
 
       평균 학점을 계산한 결과와 입력한 값을 차트로 보여주는 기능입니다.
 
-* [Navigation Drawer, WebView 사용해보기](https://github.com/YeeunJ/CreditCaculatorApp/wiki/Navigation Drawer,-WebView-사용해보기)
+* [Navigation Drawer, WebView 사용해보기](https://github.com/YeeunJ/CreditCaculatorApp/wiki/Navigation-Drawer,-WebView-사용해보기)
 
       웹뷰로 히스넷 사이트를 사용해보는 기능입니다.
 
