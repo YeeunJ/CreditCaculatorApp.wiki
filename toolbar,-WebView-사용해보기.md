@@ -20,7 +20,7 @@
 
 * card view에 이벤트 주기 
 
-     * 스와이프로 삭제할 수 있도록 기능을 제공한다.
+     * [스와이프로 삭제할 수 있도록 기능을 제공](https://developer.android.com/codelabs/android-training-cards-and-colors?index=..%2F..%2Fandroid-training#4)
 
 > 결과물
 
