@@ -18,6 +18,10 @@
 
      * 위에 toolbar를 추가하기 위해서는 layout_constraintTop_toTopOf, layout_constraintBottom_toTopOf 지정해주어야 함 .테마를 원하는 대로 지정한다. 
 
+* card view에 이벤트 주기 
+
+     * 스와이프로 삭제할 수 있도록 기능을 제공한다.
+
 > 결과물
 
 <img width="200px" src="https://github.com/YeeunJ/creditCalculator/blob/master/wikiAssets/recyclerView.gif"/>
