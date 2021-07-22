@@ -11,4 +11,4 @@
 
 > 결과물
 
-<img width="200px" src="https://github.com/YeeunJ/creditCalculator/blob/master/wikiAssets/recyclerView.gif"/>
+<img width="200px" src="https://github.com/YeeunJ/CreditCaculatorApp/blob/master/wikiAssets/1.gif"/>
