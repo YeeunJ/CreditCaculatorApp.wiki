@@ -22,5 +22,5 @@
 
       > 결과물
 
-      <img width="200px" src="https://github.com/YeeunJ/creditCalculator/blob/master/wikiAssets/cardView.gif"/>
+      <img width="200px" src="https://github.com/YeeunJ/CreditCaculatorApp/blob/master/wikiAssets/3.gif"/>
 
