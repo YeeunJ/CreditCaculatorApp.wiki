@@ -8,8 +8,15 @@
 
      * 위에 toolbar를 추가하기 위해서는 layout_constraintTop_toTopOf, layout_constraintBottom_toTopOf 지정해주어야 함 .테마를 원하는 대로 지정한다. 
 
-     * [MPAndroidChart 관련 예시 코드](https://www.mobindustry.net/how-to-quickly-implement-beautiful-charts-in-your-android-app/#h_3)
+* web view 사용해서 hisnet 띄우기
 
+     * [새 창 띄우기 참고 사이트](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=yeona0314&logNo=220790192095)
+
+     * [web view 참고 사이트](https://web-inf.tistory.com/34)
+
+     * [err_cache_miss 에러 해결](https://stackoverflow.com/questions/30637654/android-webview-gives-neterr-cache-miss-message)
+
+     * 위에 toolbar를 추가하기 위해서는 layout_constraintTop_toTopOf, layout_constraintBottom_toTopOf 지정해주어야 함 .테마를 원하는 대로 지정한다. 
 
 > 결과물
 
