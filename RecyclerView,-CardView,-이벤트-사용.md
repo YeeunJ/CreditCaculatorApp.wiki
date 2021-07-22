@@ -7,10 +7,6 @@
         ```android.support.v7.widget.RecyclerView``` 대신에 ```androidx.recyclerview.widget.RecyclerView``` 사용하기
 
 
-      > 결과물
-
-      <img width="200px" src="https://github.com/YeeunJ/creditCalculator/blob/master/wikiAssets/recyclerView.gif"/>
-
 2. CardView, 학점 관련 정보 저장을 위한 class 사용 ( [CardView 만드는 방법 링크](https://developer.android.com/guide/topics/ui/layout/cardview) )
 
     * 참고 사항
