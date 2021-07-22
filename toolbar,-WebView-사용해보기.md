@@ -24,4 +24,4 @@
 
 > 결과물
 
-<img width="200px" src="https://github.com/YeeunJ/CreditCaculatorApp/blob/master/wikiAssets/final.gif"/>
+<img width="200px" src="https://github.com/YeeunJ/CreditCaculatorApp/blob/master/wikiAssets/5.gif"/>
